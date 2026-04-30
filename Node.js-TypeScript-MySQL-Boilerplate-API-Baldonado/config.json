@@ -1,0 +1,20 @@
+{
+    "database":
+    {
+        "host": "localhost",
+        "port": 3306,
+        "user": "root",
+        "password": "123456",
+        "database": "node_mysql_api"
+    },
+    "secret": "SUPER_SECRET_KEY_REPLACE_ME_IN_PRODUCTION",
+    "emailFrom": "info@my-node-api.com",
+    "smtpOptions": {
+        "host": "smtp.ethereal.email",
+        "port": 587,
+        "auth": {
+            "user": "milford.koelpin@ethereal.email",
+            "pass": "F6P9h4xA4ysk41ATdx"
+        }
+    }
+}
